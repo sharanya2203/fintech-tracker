@@ -36,6 +36,8 @@ export default function DashboardPage() {
     router.push("/login");
     return;
   }
+  const savedUser = localStorage.getItem("user");
+    if (savedUser) setUser(JSON.parse(savedUser));
 
   fetchSummary();
   fetchAnalytics();
